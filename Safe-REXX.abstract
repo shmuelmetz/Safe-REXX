@@ -1,0 +1,14 @@
+REXX has features that can trap the unwary, especially those misled by
+its superficial similarity to languages such as PL/I and TSO CLIST.
+This article describes the common pitfalls, among them abutment,
+continuation, dropped symbols used as constants, keywords, labels and
+SIGNAL, parsing, scoping and the passing of variable references, and
+recommends ways to avoid them.  It also covers portability between
+platforms and environments: ADDRESS, input/output, PARSE SOURCE and
+the availability of function libraries.
+
+The article merges and updates "Safe REXX on the Desktop" and "Safe
+REXX in the Enterprise", both written in 1993.  It covers TSO/E REXX,
+CMS REXX, Classic REXX and OREXX on OS/2 and its successors, Regina and
+ooRexx, with a section on pitfalls specific to ooRexx and a short one
+on cREXX.
