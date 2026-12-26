@@ -9,7 +9,7 @@ System REXX), CMS, Classic REXX, Object REXX, ooRexx, Regina.
 
 ## Status
 
-`Safe-REXX-Desktop-Enterprise.md` is the merged edition — see its own
+[`Safe-REXX-Desktop-Enterprise.md`](Safe-REXX-Desktop-Enterprise.md) is the merged edition — see its own
 header comment for exactly what's done (full merge of both source
 papers, checked against every file in this repo including the
 original 1993 submissions and an intermediate 1997-98 web snapshot,
